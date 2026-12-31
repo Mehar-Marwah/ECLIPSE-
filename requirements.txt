@@ -1,5 +1,0 @@
-streamlit>=1.42,<2
-streamlit-webrtc>=0.63,<1
-opencv-python-headless>=4.10,<5
-numpy>=1.26,<3
-scipy>=1.13,<2
